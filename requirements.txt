@@ -1,0 +1,3 @@
+kumparanian==1.2.1
+torch==2.9.1
+polars==1.36.1
